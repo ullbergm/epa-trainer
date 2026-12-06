@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.4.0](https://github.com/ullbergm/epa-trainer/compare/v1.3.0...v1.4.0) (2026-12-06)
+
+
+### Features
+
+* **engine:** bottom tab bar on phones and wider panel layouts on desktop ([df363dc](https://github.com/ullbergm/epa-trainer/commit/df363dcc48ddeb1a7ca2336c22f3cc8ec529c741))
+
+
+### Bug Fixes
+
+* sync trainer-engine v2.5.0 ([df363dc](https://github.com/ullbergm/epa-trainer/commit/df363dcc48ddeb1a7ca2336c22f3cc8ec529c741))
+
 ## [1.3.0](https://github.com/ullbergm/epa-trainer/compare/v1.2.1...v1.3.0) (2026-12-06)
 
 
