@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.1](https://github.com/ullbergm/epa-trainer/compare/v1.4.0...v1.4.1) (2026-12-06)
+
+
+### Bug Fixes
+
+* **engine:** open the About page when the app loads straight at it ([104d9b9](https://github.com/ullbergm/epa-trainer/commit/104d9b9f4a0c29957068e081340126ad4fadfaf6))
+* sync trainer-engine v2.5.1 ([104d9b9](https://github.com/ullbergm/epa-trainer/commit/104d9b9f4a0c29957068e081340126ad4fadfaf6))
+
 ## [1.4.0](https://github.com/ullbergm/epa-trainer/compare/v1.3.0...v1.4.0) (2026-12-06)
 
 
